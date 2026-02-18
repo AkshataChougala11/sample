@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-18T11:55:57 IST" name="Suite" finished-at="2026-02-18T11:55:57 IST" duration-ms="108">
+    <groups>
+      <group name="smoke">
+        <method signature="Task1.car()[pri:0, instance:Practice22.Task1@5d534f5d]" name="car" class="Practice22.Task1"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-02-18T11:55:57 IST" name="Test" finished-at="2026-02-18T11:55:57 IST" duration-ms="108">
+      <class name="Practice22.Task1">
+        <test-method signature="car()[pri:0, instance:Practice22.Task1@5d534f5d]" started-at="2026-02-18T11:55:57 IST" name="car" finished-at="2026-02-18T11:55:57 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- car -->
+      </class> <!-- Practice22.Task1 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
